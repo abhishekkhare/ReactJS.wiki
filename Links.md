@@ -42,3 +42,7 @@ https://medium.freecodecamp.org/summer-is-over-you-should-be-coding-heres-yet-an
 https://reactjs.org/community/examples.html
 
 https://reactjs.org/docs/events.html#supported-events
+
+https://engineering.musefind.com/react-lifecycle-methods-how-and-when-to-use-them-2111a1b692b1
+
+https://reactjs.org/blog/2018/03/29/react-v-16-3.html#component-lifecycle-changes
